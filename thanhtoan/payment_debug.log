@@ -1,0 +1,163 @@
+2025-06-04 07:47:24 - Payment process started
+2025-06-04 07:47:24 - POST data received: Array
+(
+    [payment_method] => momo
+    [room_id] => 18
+    [price] => 300000
+    [checkin] => 2025-06-04
+    [checkout] => 2025-06-06
+    [room_quantity] => 3
+)
+
+2025-06-04 07:47:24 - Session booking data saved: Array
+(
+    [room_id] => 18
+    [check_in] => 2025-06-04
+    [check_out] => 2025-06-06
+    [room_quantity] => 3
+    [order_id] => ORD_30_68662
+    [total_pay] => 1800000
+)
+
+2025-06-04 07:47:24 - Session payment data saved: Array
+(
+    [order_id] => ORD_30_68662
+    [amount] => 1800000
+    [payment_method] => momo
+)
+
+2025-06-04 07:47:24 - MoMo: Starting MoMo payment for order: ORD_30_68662, amount: 1800000
+2025-06-04 07:47:24 - MoMo: Saved session data to temp file: C:\Users\admin\AppData\Local\Temp/payment_ORD_30_68662.json
+2025-06-04 07:47:24 - MoMo: MoMo parameters prepared
+2025-06-04 07:47:24 - MoMo: Redirect URL: http://localhost/KimochiHotel/thanhtoan/success.php
+2025-06-04 07:47:24 - MoMo: IPN URL: http://localhost/KimochiHotel/thanhtoan/success.php
+2025-06-04 07:47:24 - MoMo: Sending request to MoMo with data: Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1748998044
+    [amount] => 1800000
+    [orderId] => ORD_30_68662_1748998044
+    [orderInfo] => Thanh toan phong khach san
+    [redirectUrl] => http://localhost/KimochiHotel/thanhtoan/success.php
+    [ipnUrl] => http://localhost/KimochiHotel/thanhtoan/success.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => a09ba751fd98a386842ee5b96599b93732d47faf750a15e774c7e3cd9b770a4a
+)
+
+2025-06-04 07:47:24 - MoMo: Executing POST request to: https://test-payment.momo.vn/v2/gateway/api/create
+2025-06-04 07:47:24 - MoMo: MoMo response: Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [orderId] => ORD_30_68662_1748998044
+    [requestId] => 1748998044
+    [amount] => 1800000
+    [responseTime] => 1748998114812
+    [message] => Thành công.
+    [resultCode] => 0
+    [payUrl] => https://test-payment.momo.vn/v2/gateway/pay?t=TU9NT0JLVU4yMDE4MDUyOXxPUkRfMzBfNjg2NjJfMTc0ODk5ODA0NA&s=fe8edee87591eabf646b0b95937e28214921cb4b0d1e4fdde7a6487969e1bcf0
+    [signature] => 5f89561e2075b45ed4e2d07b1f0f4c517b919d39dd1677b47beb5217e2744c4f
+)
+
+2025-06-04 07:47:24 - MoMo: Redirecting to MoMo payment page: https://test-payment.momo.vn/v2/gateway/pay?t=TU9NT0JLVU4yMDE4MDUyOXxPUkRfMzBfNjg2NjJfMTc0ODk5ODA0NA&s=fe8edee87591eabf646b0b95937e28214921cb4b0d1e4fdde7a6487969e1bcf0
+2025-06-04 07:53:12 - Payment process started
+2025-06-04 07:53:12 - POST data received: Array
+(
+    [payment_method] => vnpay
+    [room_id] => 18
+    [price] => 300000
+    [checkin] => 2025-06-04
+    [checkout] => 2025-06-06
+    [room_quantity] => 2
+)
+
+2025-06-04 07:53:12 - Session booking data saved: Array
+(
+    [room_id] => 18
+    [check_in] => 2025-06-04
+    [check_out] => 2025-06-06
+    [room_quantity] => 2
+    [order_id] => ORD_12_29536
+    [total_pay] => 1200000
+)
+
+2025-06-04 07:53:12 - Session payment data saved: Array
+(
+    [order_id] => ORD_12_29536
+    [amount] => 1200000
+    [payment_method] => vnpay
+)
+
+2025-06-04 07:53:12 - VNPay: Starting VNPay payment for order: ORD_12_29536, amount: 1200000
+2025-06-04 07:53:12 - VNPay: VNPay parameters prepared
+2025-06-04 07:53:12 - VNPay: Generated VNPay URL: https://sandbox.vnpayment.vn/paymentv2/vpcpay.html?vnp_Amount=120000000&vnp_Command=pay&vnp_CreateDate=20250604075312&vnp_CurrCode=VND&vnp_IpAddr=%3A%3A1&vnp_Locale=vn&vnp_OrderInfo=Thanh+toan+GD%3AORD_12_29536&vnp_OrderType=billpayment&vnp_ReturnUrl=http%3A%2F%2Flocalhost%2FKimochiHotel%2Fthanhtoan%2Fsuccess.php&vnp_TmnCode=262XSFHX&vnp_TxnRef=ORD_12_29536&vnp_Version=2.1.0&vnp_SecureHash=fb03ef67d89df3bb0168df774a02f431e1d9d239cc7534162ae382900f46a87242f1c0c066138cc3d41af05804c3b73d88f700717a90def69d93a47d254311eb
+2025-06-04 07:53:12 - VNPay: Redirecting to VNPay payment page
+2025-07-19 06:16:17 - Success: Payment callback received
+2025-07-19 06:16:17 - Success: GET params: Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [orderId] => ORD_29_27329_1752898452
+    [requestId] => 1752898452
+    [amount] => 2500000
+    [orderInfo] => Thanh toan phong khach san
+    [orderType] => momo_wallet
+    [transId] => 4547894063
+    [resultCode] => 0
+    [message] => Successful.
+    [payType] => napas
+    [responseTime] => 1752898582251
+    [extraData] => 
+    [signature] => 8e7585a8061ce81338b91fbc70522ff96162e82fee988b27c006172c89122bf8
+)
+
+2025-07-19 06:16:17 - Success: SESSION data: Array
+(
+    [login] => 1
+    [uId] => 29
+    [uName] => TRUYỆN MÀU
+    [uPic] => IMG_50035.jpg
+    [uPhone] => 0343798325
+    [room] => Array
+        (
+            [id] => 22
+            [name] => Phòng Thanh Tịnh
+            [price] => 500000
+            [payment] => 
+            [available] => 
+        )
+
+    [booking] => Array
+        (
+            [room_id] => 22
+            [check_in] => 2025-07-19
+            [check_out] => 2025-07-20
+            [room_quantity] => 5
+            [order_id] => ORD_29_27329
+            [total_pay] => 2500000
+        )
+
+    [payment_data] => Array
+        (
+            [order_id] => ORD_29_27329
+            [amount] => 2500000
+            [payment_method] => momo
+        )
+
+    [momo_transaction] => Array
+        (
+            [order_id] => ORD_29_27329_1752898452
+            [amount] => 2500000
+            [request_id] => 1752898452
+            [redirect_time] => 1752898452
+        )
+
+)
+
+2025-07-19 06:16:17 - Success: Started database transaction
+2025-07-19 06:16:17 - Success: Processing MOMO response
+2025-07-19 06:16:17 - Success: Payment successful, proceeding with database update
+2025-07-19 06:16:17 - Success: Booking saved successfully with ID: 159
+2025-07-19 06:16:17 - Success: Booking details saved successfully

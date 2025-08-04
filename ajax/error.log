@@ -1,0 +1,60 @@
+[29-May-2025 19:20:11 Asia/Ho_Chi_Minh] Received POST data: Array
+(
+    [check_availability] => 
+    [check_in] => 2025-06-28
+    [check_out] => 2025-06-29
+    [room_quantity] => 1
+    [room_id] => 22
+)
+
+[29-May-2025 19:20:11 Asia/Ho_Chi_Minh] Processing request - Room ID: 22, Quantity: 1, Check-in: 2025-06-28, Check-out: 2025-06-29
+[29-May-2025 19:20:11 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\KimochiHotel\ajax\confirm_booking.php:175
+Stack trace:
+#0 C:\xampp\htdocs\KimochiHotel\ajax\confirm_booking.php(175): mysqli_stmt_bind_param(Object(mysqli_stmt), 'sssssssssssssi', '2025-06-28', '2025-06-28', '2025-06-29', '2025-06-29', '2025-06-28', '2025-06-29', '2025-06-28', '2025-06-28', '2025-06-29', '2025-06-29', '2025-06-28', '2025-06-29', 22)
+#1 {main}
+  thrown in C:\xampp\htdocs\KimochiHotel\ajax\confirm_booking.php on line 175
+[29-May-2025 19:20:11 Asia/Ho_Chi_Minh] Received POST data: Array
+(
+    [check_availability] => 
+    [check_in] => 2025-06-28
+    [check_out] => 2025-06-29
+    [room_quantity] => 1
+    [room_id] => 22
+)
+
+[29-May-2025 19:20:11 Asia/Ho_Chi_Minh] Processing request - Room ID: 22, Quantity: 1, Check-in: 2025-06-28, Check-out: 2025-06-29
+[29-May-2025 19:20:11 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\KimochiHotel\ajax\confirm_booking.php:175
+Stack trace:
+#0 C:\xampp\htdocs\KimochiHotel\ajax\confirm_booking.php(175): mysqli_stmt_bind_param(Object(mysqli_stmt), 'sssssssssssssi', '2025-06-28', '2025-06-28', '2025-06-29', '2025-06-29', '2025-06-28', '2025-06-29', '2025-06-28', '2025-06-28', '2025-06-29', '2025-06-29', '2025-06-28', '2025-06-29', 22)
+#1 {main}
+  thrown in C:\xampp\htdocs\KimochiHotel\ajax\confirm_booking.php on line 175
+[29-May-2025 19:24:22 Asia/Ho_Chi_Minh] Received POST data: Array
+(
+    [check_availability] => 
+    [check_in] => 2025-07-29
+    [check_out] => 2025-07-30
+    [room_quantity] => 1
+    [room_id] => 22
+)
+
+[29-May-2025 19:24:22 Asia/Ho_Chi_Minh] Processing request - Room ID: 22, Quantity: 1, Check-in: 2025-07-29, Check-out: 2025-07-30
+[29-May-2025 19:24:22 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\KimochiHotel\ajax\confirm_booking.php:175
+Stack trace:
+#0 C:\xampp\htdocs\KimochiHotel\ajax\confirm_booking.php(175): mysqli_stmt_bind_param(Object(mysqli_stmt), 'sssssssssssssi', '2025-07-29', '2025-07-29', '2025-07-30', '2025-07-30', '2025-07-29', '2025-07-30', '2025-07-29', '2025-07-29', '2025-07-30', '2025-07-30', '2025-07-29', '2025-07-30', 22)
+#1 {main}
+  thrown in C:\xampp\htdocs\KimochiHotel\ajax\confirm_booking.php on line 175
+[29-May-2025 19:24:22 Asia/Ho_Chi_Minh] Received POST data: Array
+(
+    [check_availability] => 
+    [check_in] => 2025-07-29
+    [check_out] => 2025-07-30
+    [room_quantity] => 1
+    [room_id] => 22
+)
+
+[29-May-2025 19:24:22 Asia/Ho_Chi_Minh] Processing request - Room ID: 22, Quantity: 1, Check-in: 2025-07-29, Check-out: 2025-07-30
+[29-May-2025 19:24:22 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\KimochiHotel\ajax\confirm_booking.php:175
+Stack trace:
+#0 C:\xampp\htdocs\KimochiHotel\ajax\confirm_booking.php(175): mysqli_stmt_bind_param(Object(mysqli_stmt), 'sssssssssssssi', '2025-07-29', '2025-07-29', '2025-07-30', '2025-07-30', '2025-07-29', '2025-07-30', '2025-07-29', '2025-07-29', '2025-07-30', '2025-07-30', '2025-07-29', '2025-07-30', 22)
+#1 {main}
+  thrown in C:\xampp\htdocs\KimochiHotel\ajax\confirm_booking.php on line 175

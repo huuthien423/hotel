@@ -1,0 +1,65 @@
+2025-07-19 11:14:12 - Payment process started
+2025-07-19 11:14:12 - POST data received: Array
+(
+    [payment_method] => momo
+    [room_id] => 22
+    [price] => 500000
+    [checkin] => 2025-07-19
+    [checkout] => 2025-07-20
+    [room_quantity] => 5
+)
+
+2025-07-19 11:14:12 - Session booking data saved: Array
+(
+    [room_id] => 22
+    [check_in] => 2025-07-19
+    [check_out] => 2025-07-20
+    [room_quantity] => 5
+    [order_id] => ORD_29_27329
+    [total_pay] => 2500000
+)
+
+2025-07-19 11:14:12 - Session payment data saved: Array
+(
+    [order_id] => ORD_29_27329
+    [amount] => 2500000
+    [payment_method] => momo
+)
+
+2025-07-19 11:14:12 - MoMo: Starting MoMo payment for order: ORD_29_27329, amount: 2500000
+2025-07-19 11:14:12 - MoMo: Saved session data to temp file: C:\Users\admin\AppData\Local\Temp/payment_ORD_29_27329.json
+2025-07-19 11:14:12 - MoMo: MoMo parameters prepared
+2025-07-19 11:14:12 - MoMo: Redirect URL: http://localhost/KimochiHotel/thanhtoan/success.php
+2025-07-19 11:14:12 - MoMo: IPN URL: http://localhost/KimochiHotel/thanhtoan/success.php
+2025-07-19 11:14:12 - MoMo: Sending request to MoMo with data: Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1752898452
+    [amount] => 2500000
+    [orderId] => ORD_29_27329_1752898452
+    [orderInfo] => Thanh toan phong khach san
+    [redirectUrl] => http://localhost/KimochiHotel/thanhtoan/success.php
+    [ipnUrl] => http://localhost/KimochiHotel/thanhtoan/success.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => b2fbe7aa838142044c40af3500282a70df266f4b6d7e12de916afb07d54e348b
+)
+
+2025-07-19 11:14:12 - MoMo: Executing POST request to: https://test-payment.momo.vn/v2/gateway/api/create
+2025-07-19 11:14:12 - MoMo: MoMo response: Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [orderId] => ORD_29_27329_1752898452
+    [requestId] => 1752898452
+    [amount] => 2500000
+    [responseTime] => 1752898461278
+    [message] => Thành công.
+    [resultCode] => 0
+    [payUrl] => https://test-payment.momo.vn/v2/gateway/pay?t=TU9NT0JLVU4yMDE4MDUyOXxPUkRfMjlfMjczMjlfMTc1Mjg5ODQ1Mg&s=5829c54e462b0ccd48710f9fdb8963288144cf7202bb3d4b522e7811de47dca7
+    [signature] => 121524acd8f3add5511f86367248545b4797b0910f89d498217e1bcc5dc0df61
+)
+
+2025-07-19 11:14:12 - MoMo: Redirecting to MoMo payment page: https://test-payment.momo.vn/v2/gateway/pay?t=TU9NT0JLVU4yMDE4MDUyOXxPUkRfMjlfMjczMjlfMTc1Mjg5ODQ1Mg&s=5829c54e462b0ccd48710f9fdb8963288144cf7202bb3d4b522e7811de47dca7

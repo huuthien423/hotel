@@ -1,0 +1,26 @@
+Response from MoMo: Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [orderId] => ORD_327985887_1748490399
+    [requestId] => 1748490399
+    [amount] => 400000
+    [responseTime] => 1748490400042
+    [message] => Thành công.
+    [resultCode] => 0
+    [payUrl] => https://test-payment.momo.vn/v2/gateway/pay?t=TU9NT0JLVU4yMDE4MDUyOXxPUkRfMzI3OTg1ODg3XzE3NDg0OTAzOTk&s=f0a1967d010429d15a364f014ebba17de6be234350b4a8709539cacdf71c8b66
+    [signature] => 5f21d70862e90dea013d15da7da1e0cb95fa156d0a6c3cd75939d96f82079187
+)
+
+Response from MoMo: Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [orderId] => ORD_32720344_1748504268
+    [requestId] => 1748504268
+    [amount] => 3000000
+    [responseTime] => 1748504269197
+    [message] => Thành công.
+    [resultCode] => 0
+    [payUrl] => https://test-payment.momo.vn/v2/gateway/pay?t=TU9NT0JLVU4yMDE4MDUyOXxPUkRfMzI3MjAzNDRfMTc0ODUwNDI2OA&s=9500257f84e62a3bbeeebb5243b1f279c54733377b10fcf3e4604c8868dcdf5d
+    [signature] => c2bf8a2919c89953225b65d6ffd1c24332903ddd1dde0c8d4900f54483ff2eb9
+)
+
